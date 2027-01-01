@@ -12,7 +12,7 @@ const TXT={
            en:['Projects','Two cities, one network','Four domain controllers and an IPsec VPN link Strasbourg and Mulhouse in my Windows Server 2025 lab.']},
  watch:{fr:['Veille','Garder un œil sur l’horizon','Six sujets suivis de près, surtout l’IA et la cybersécurité, avec les articles à lire.'],
         en:[CONTENU_EN.fil.veille.n,CONTENU_EN.veille.titre,'Six topics I follow closely, mostly AI and cybersecurity, with the articles to read.']},
- contact:{fr:['Contact',CONTENU.contact.titre,'alexandru.voicu674@gmail.com'],en:['Contact',CONTENU_EN.contact.titre,'alexandru.voicu674@gmail.com']}
+ contact:{fr:['Contact',CONTENU.contact.titre,'\u0061\u006c\u0065\u0078\u0061\u006e\u0064\u0072\u0075\u002e\u0076\u006f\u0069\u0063\u0075\u0036\u0037\u0034\u0040\u0067\u006d\u0061\u0069\u006c\u002e\u0063\u006f\u006d'],en:['Contact',CONTENU_EN.contact.titre,'\u0061\u006c\u0065\u0078\u0061\u006e\u0064\u0072\u0075\u002e\u0076\u006f\u0069\u0063\u0075\u0036\u0037\u0034\u0040\u0067\u006d\u0061\u0069\u006c\u002e\u0063\u006f\u006d']}
 };
 const KEYS=Object.keys(TXT);
 const UI={fr:{go:'Voir mes projets',mail:'Me contacter',day:'Jour',night:'Nuit',home:'Accueil',menu:'Menu',skills:'Compétences',exam:'Épreuve E5',deal:CONTENU.accueil.phrase,legal:'Mentions légales',soon:'Cette page sera créée une fois le style choisi.'},

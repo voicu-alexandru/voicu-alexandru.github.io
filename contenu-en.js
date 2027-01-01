@@ -1152,7 +1152,7 @@ const CONTENU_EN={
  "contact": {
   "titre": "Get in touch",
   "intro": "A question, an idea, a project? Fill in the form or write to me directly. I will reply by email.",
-  "mail": "alexandru.voicu674@gmail.com",
+  "mail": "\u0061\u006c\u0065\u0078\u0061\u006e\u0064\u0072\u0075\u002e\u0076\u006f\u0069\u0063\u0075\u0036\u0037\u0034\u0040\u0067\u006d\u0061\u0069\u006c\u002e\u0063\u006f\u006d",
   "linkedin": "https://www.linkedin.com/in/alexandru-voicu-303941235",
   "mention": "All fields are required, except the company. Your details are only used to reply to you.",
   "merci": "Thank you, your message has been sent. I will reply as soon as I can.",
@@ -1170,7 +1170,7 @@ const CONTENU_EN={
   "blocs": [
    [
     "Publisher",
-    "This personal, non-commercial site is published by Alexandru Voicu. To reach me: alexandru.voicu674@gmail.com."
+    "This personal, non-commercial site is published by Alexandru Voicu. To reach me: \u0061\u006c\u0065\u0078\u0061\u006e\u0064\u0072\u0075\u002e\u0076\u006f\u0069\u0063\u0075\u0036\u0037\u0034\u0040\u0067\u006d\u0061\u0069\u006c\u002e\u0063\u006f\u006d."
    ],
    [
     "Host",

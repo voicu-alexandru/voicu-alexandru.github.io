@@ -1156,7 +1156,7 @@ const CONTENU={
  "contact": {
   "titre": "Me contacter",
   "intro": "Une question, une idée, un projet ? Remplissez le formulaire ou écrivez-moi directement. Je vous réponds par e-mail.",
-  "mail": "alexandru.voicu674@gmail.com",
+  "mail": "\u0061\u006c\u0065\u0078\u0061\u006e\u0064\u0072\u0075\u002e\u0076\u006f\u0069\u0063\u0075\u0036\u0037\u0034\u0040\u0067\u006d\u0061\u0069\u006c\u002e\u0063\u006f\u006d",
   "linkedin": "https://www.linkedin.com/in/alexandru-voicu-303941235",
   "mention": "Tous les champs sont obligatoires, sauf l’entreprise. Vos informations servent uniquement à vous répondre.",
   "merci": "Merci, votre message est parti. Je vous réponds dès que possible.",
@@ -1174,7 +1174,7 @@ const CONTENU={
   "blocs": [
    [
     "L’éditeur",
-    "Ce site personnel, sans but commercial, est publié par Alexandru Voicu. Pour me joindre : alexandru.voicu674@gmail.com."
+    "Ce site personnel, sans but commercial, est publié par Alexandru Voicu. Pour me joindre : \u0061\u006c\u0065\u0078\u0061\u006e\u0064\u0072\u0075\u002e\u0076\u006f\u0069\u0063\u0075\u0036\u0037\u0034\u0040\u0067\u006d\u0061\u0069\u006c\u002e\u0063\u006f\u006d."
    ],
    [
     "L’hébergeur",
