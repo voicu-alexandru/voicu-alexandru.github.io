@@ -1,0 +1,8 @@
+/* structure commune des maquettes « conte » ; chaque page apporte ses couleurs et ses lettres */
+#world{height:var(--len,600vh)}#view{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#c{position:absolute;inset:0;width:100%;height:100%;display:block}
+.card{position:absolute;left:clamp(18px,6vw,104px);top:clamp(82px,15vh,160px);width:min(480px,calc(100vw - 36px));opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.card.on{opacity:1;visibility:visible}.card p{overflow-wrap:anywhere}
+.quests{list-style:none;margin:0;padding:0}.quests button{min-height:46px;padding:0;text-align:left}#qp{min-height:4.5em}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}.row a{min-height:48px;display:flex;align-items:center;text-decoration:none}
+@media(max-width:700px){.card{top:76px}}@media(max-height:700px) and (min-width:701px){.card{top:80px}}
